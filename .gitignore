@@ -6,6 +6,9 @@ env/*.env
 
 # Recording output
 *.mp4
+# All top-level dirs are recording output, except env/
+/*/
+!/env/
 
 # macOS
 .DS_Store
